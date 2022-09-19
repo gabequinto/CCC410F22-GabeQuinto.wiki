@@ -2,6 +2,7 @@
 This document represents my current topic decomposition, however this is subject to change.
 
 # MINDMAP
+![image](https://user-images.githubusercontent.com/78443183/191067894-e394e3c0-e160-4865-a6b9-25711acc5f96.png)
 
 # SSH 
 This program will be able to ssh into remote systems in order to check compliance or triage remotely. 
