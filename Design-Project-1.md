@@ -1,6 +1,9 @@
 ### Deliverable Statement and Objectives
 ---
-For my capstone I am attempting to create a golang program that is able to do Linux triage and security compliance checking. For Design Project 1 I attempted to complete three objectives within this program which were creating an ssh session with a remote machine, being able to execute commands on the remote machine, and finally being able to scp files to the remote machine. 
+For my capstone I am attempting to create a golang program that is able to do Linux triage and security compliance checking. For Design Project 1 I attempted to complete three objectives within this program which were the following:
+* Creating an ssh session with a remote machine 
+* Being able to execute commands on the remote machine
+* Being able to scp files to the remote machine. 
 
 ### References
 ---
